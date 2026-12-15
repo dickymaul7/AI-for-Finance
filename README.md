@@ -5,8 +5,8 @@ Landing page pendaftaran dan konsultasi WhatsApp untuk program **AI for Finance 
 - **Tanggal Program:** 15 – 16 Januari 2027
 - **Contact Person (WhatsApp):** Ateta (`0858 9002 6598`)
 - **Pemateri:**
-  - **Noer Ardiansyah Laksana** — AI for Business Expert
-  - **Roni Sulistyo Sutrisno** — AI Governance Expert, Former ISO Technical Committee Member
+  - **Noer Ardiansyah Laksana** — AI for Business Expert (7+ Years Experience)
+  - **Roni Sulistyo Sutrisno** — AI Governance Expert, Former ISO Technical Committee Member (20+ Years Experience)
   - **Aditya Prima Putera** — Finance Expert with 15+ Years of Experience
 
 ## Struktur Proyek
