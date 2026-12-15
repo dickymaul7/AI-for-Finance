@@ -54,7 +54,7 @@
       }
 
       const lines = [
-        "Halo Ateta, saya ingin konsultasi & mendapatkan informasi lebih lanjut terkait program *AI for Finance* (Finance Signature Series — Proxsis Academy × ICFI, 15–16 Januari 2027).",
+        "Halo Ateta, saya ingin konsultasi & mendapatkan informasi lebih lanjut terkait program *AI for Finance* (Finance Signature Series — Proxsis Academy × ICFI, 29–30 Januari 2027).",
         "",
         "*Data Calon Peserta:*",
         `• Nama: ${fullName}`

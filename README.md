@@ -2,7 +2,7 @@
 
 Landing page pendaftaran dan konsultasi WhatsApp untuk program **AI for Finance (Finance Signature Series)** persembahan **Proxsis Academy × ICFI (Indonesia Capital and Finance Institute)**.
 
-- **Tanggal Program:** 15 – 16 Januari 2027
+- **Tanggal Program:** 29 – 30 Januari 2027
 - **Contact Person (WhatsApp):** Ateta (`0858 9002 6598`)
 - **Pemateri:**
   - **Noer Ardiansyah Laksana** — AI for Business Expert (7+ Years Experience)
