@@ -75,6 +75,7 @@
       lines.push("", "Mohon dibantu informasi detailnya. Terima kasih!");
 
       const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      if (window.fbq) fbq('track', 'Contact', {content_name: 'AI for Finance'});
       window.open(waUrl, "_blank", "noopener,noreferrer");
     });
   }
