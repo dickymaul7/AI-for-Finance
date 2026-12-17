@@ -936,33 +936,44 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 28px 24px 12px;
+  padding: 20px 20px 0;
   background:
-    radial-gradient(circle at 50% 45%, rgba(185, 28, 28, 0.28) 0%, rgba(20, 7, 10, 0.92) 72%),
+    radial-gradient(circle at 50% 42%, rgba(185, 28, 28, 0.24) 0%, rgba(20, 7, 10, 0.92) 72%),
     #140608;
 }
 
 .speaker-avatar-frame {
-  width: 152px;
-  height: 192px;
-  border-radius: 18px;
+  position: relative;
+  width: 100%;
+  max-width: 270px;
+  aspect-ratio: 3 / 3.85;
+  border-radius: 16px;
   overflow: hidden;
-  padding: 3px;
-  background: linear-gradient(145deg, rgba(229, 193, 88, 0.5), rgba(200, 30, 36, 0.35) 55%, rgba(255, 255, 255, 0.12));
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+  padding: 2px;
+  background: linear-gradient(160deg, rgba(229, 193, 88, 0.42), rgba(200, 30, 36, 0.28) 55%, rgba(23, 11, 14, 0.2) 100%);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
 }
 
 .speaker-avatar-frame.gold {
-  background: linear-gradient(145deg, #f6dc8b 0%, #c99d32 55%, rgba(200, 30, 36, 0.5) 100%);
-  box-shadow: 0 14px 38px rgba(212, 166, 58, 0.22);
+  background: linear-gradient(160deg, #f6dc8b 0%, #c99d32 50%, rgba(200, 30, 36, 0.4) 100%);
+  box-shadow: 0 16px 40px rgba(212, 166, 58, 0.22);
+}
+
+.speaker-avatar-frame::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 14px;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(23, 11, 14, 0.72) 0%, rgba(23, 11, 14, 0) 26%);
 }
 
 .speaker-photo {
   width: 100%;
   height: 100%;
-  border-radius: 15px;
+  border-radius: 14px;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 12%;
   transition: transform 0.45s ease;
 }
 
