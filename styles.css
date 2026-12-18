@@ -1194,6 +1194,8 @@ a {
 }
 
 .wa-form input[type="text"],
+.wa-form input[type="tel"],
+.wa-form input[type="email"],
 .wa-form select,
 .wa-form textarea {
   width: 100%;
@@ -1261,9 +1263,50 @@ a {
   border-color: var(--gold);
 }
 
+.form-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: -8px;
+  line-height: 1.45;
+}
+
+.form-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(229, 193, 88, 0.06);
+  border: 1px solid rgba(229, 193, 88, 0.2);
+}
+
+.consent-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.form-consent p {
+  font-size: 0.79rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.form-consent strong {
+  color: #ffffff;
+}
+
 .form-error {
   font-size: 0.85rem;
   color: #ff7c80;
+  min-height: 0;
+}
+
+.form-success {
+  font-size: 0.85rem;
+  color: #79f2a4;
   min-height: 0;
 }
 
