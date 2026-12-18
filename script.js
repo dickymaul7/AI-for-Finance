@@ -6,7 +6,7 @@
   // Tempelkan URL Web App dari Google Apps Script di bawah ini
   // Contoh: "https://script.google.com/macros/s/AKfycbx.../exec"
   // Lihat file `google-apps-script.gs` untuk panduan setup 2 menit.
-  const GOOGLE_SHEETS_WEBHOOK_URL = "";
+  const GOOGLE_SHEETS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwGnyjnQUN39SeLgv7L7vVYZ2NmniYpDbVe_wiHsnPhfqTKnkv4xVOswVZAUCNeFTTC/exec";
 
   // Deteksi & simpan asal iklan (A, B, C, D atau parameter UTM) sejak halaman dibuka
   function captureAdSource() {
